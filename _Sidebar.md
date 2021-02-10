@@ -10,7 +10,7 @@
 **Cahier des charges**
 
 * [Présentation du client](https://github.com/ArnaudW29/projetDEV3/wiki/Pr%C3%A9sentation-du-client)
-* [Users stories](
+* [Users stories](https://github.com/ArnaudW29/projetDEV3/wiki/Users-stories)
 
 
 **Liens utiles**
