@@ -2,9 +2,13 @@
 
 <h1>Users stories:</h1>
 <h4>
-<code>US1</code> "En tant qu’utilisateur j’aimerais avoir accès à une page d’accueil me permettant de voir la liste des jeux."
+<code>US1</code> En tant qu’utilisateur j’aimerais avoir accès à une page d’accueil me permettant de voir la liste des jeux.
 </h4>
-<li>En tant que visiteur, j’aimerais avoir accès à une description des jeux proposés.</li>
+<details></details>
+<h4>
+<code>US2</code> En tant que visiteur, j’aimerais avoir accès à une description des jeux proposés.
+</h4>
+<details></details>
 <li>En tant que visiteur j’aimerais avoir accès à une page d’accueil me permettant de voir le classement général des jeux.</li>
 <li>En tant que visiteur, j’aimerais pouvoir créer un compte afin de pouvoir accéder au contenu du site.</li>
 <li>En tant qu’utilisateur, j’aimerais pouvoir me connecter à mon compte afin d’y avoir accès.</li>
