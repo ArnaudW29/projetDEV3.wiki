@@ -1,6 +1,6 @@
 **Wiki**
 
-* [Acceuil](https://github.com/ArnaudW29/projetDEV3/wiki)
+* [Accueil](https://github.com/ArnaudW29/projetDEV3/wiki/Accueil)
 * [MVP](https://github.com/ArnaudW29/projetDEV3/wiki/MVP)
 * [Plan de travail](https://github.com/ArnaudW29/projetDEV3/wiki/Plan-de-travail)
 * [Déroulement du projet](https://github.com/ArnaudW29/projetDEV3/wiki/D%C3%A9roulement-du-projet)
