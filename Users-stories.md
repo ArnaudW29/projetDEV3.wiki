@@ -9,9 +9,19 @@
 <code>US2</code> En tant que visiteur, j’aimerais avoir accès à une description des jeux proposés.
 </h4>
 <details></details>
-<li>En tant que visiteur j’aimerais avoir accès à une page d’accueil me permettant de voir le classement général des jeux.</li>
-<li>En tant que visiteur, j’aimerais pouvoir créer un compte afin de pouvoir accéder au contenu du site.</li>
-<li>En tant qu’utilisateur, j’aimerais pouvoir me connecter à mon compte afin d’y avoir accès.</li>
+<h4>
+<code>US3</code> En tant que visiteur j’aimerais avoir accès à une page d’accueil me permettant de voir le classement général des jeux.
+</h4>
+<details></details>
+<h4>
+<code>US4</code> En tant que visiteur, j’aimerais pouvoir créer un compte afin de pouvoir accéder au contenu du site.
+</h4>
+<details></details>
+<h4>
+<code>US5</code> En tant qu’utilisateur, j’aimerais pouvoir me connecter à mon compte afin d’y avoir accès.
+</h4>
+<details></details>
+
 <li>En tant qu’utilisateur, j’aimerais pouvoir jouer au 421.</li>
 <li>En tant qu’utilisateur, j’aimerais pouvoir jouer au puissance 4.</li>
 <li>En tant qu’utilisateur, j’aimerais pouvoir jouer au morpion.</li>
