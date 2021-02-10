@@ -1,0 +1,1 @@
+[DAXHELET Nicolas](https://github.com/nicodax), [DELANNOIT Grégoire](https://github.com/TheGregouze), [WAETERMANS arnaud](https://github.com/ArnaudW29) et [BOTTY Sébastien](https://github.com/SebastienBotty)
