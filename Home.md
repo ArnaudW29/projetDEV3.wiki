@@ -5,7 +5,7 @@
 <h1 align="center">Projet Python : Développement Informatique 3.</h1>
 
 <p align="center">
-  Groupe 15 : [DAXHELET Nicolas](https://github.com/nicodax), [DELANNOIT Grégoire](https://github.com/TheGregouze), [WAETERMANS arnaud](https://github.com/ArnaudW29) et [BOTTY Sébastien](https://github.com/SebastienBotty).
+  Groupe 15 :[DAXHELET Nicolas](https://github.com/nicodax), [DELANNOIT Grégoire](https://github.com/TheGregouze), [WAETERMANS arnaud](https://github.com/ArnaudW29) et [BOTTY Sébastien](https://github.com/SebastienBotty).
 </p>
 <p align="center">
   Professeur : DUBRUILLE Xavier.
