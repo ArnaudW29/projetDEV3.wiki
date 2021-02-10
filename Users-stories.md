@@ -1,6 +1,9 @@
+
+
 <h1>Users stories:</h1>
+
 <ul>
-<li>En tant qu’utilisateur j’aimerais avoir accès à une page d’accueil me permettant de voir la liste des jeux.</li>
+<code>US1</code>En tant qu’utilisateur j’aimerais avoir accès à une page d’accueil me permettant de voir la liste des jeux.
 <li>En tant que visiteur, j’aimerais avoir accès à une description des jeux proposés.</li>
 <li>En tant que visiteur j’aimerais avoir accès à une page d’accueil me permettant de voir le classement général des jeux.</li>
 <li>En tant que visiteur, j’aimerais pouvoir créer un compte afin de pouvoir accéder au contenu du site.</li>
