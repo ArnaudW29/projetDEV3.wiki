@@ -58,7 +58,7 @@
 </h4>
 <details></details>
 <h4>
-<code>US15</code En tant qu’administrateur, j’aimerais avoir accès à la liste des différents signalements.
+<code>US15</code> En tant qu’administrateur, j’aimerais avoir accès à la liste des différents signalements.
 </h4>
 <details></details>
 <h4>
