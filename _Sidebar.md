@@ -6,7 +6,7 @@
 * [Participation](https://github.com/ArnaudW29/projetDEV3/wiki/Participation)
 * [Ressenti du projet](https://github.com/ArnaudW29/projetDEV3/wiki/Ressenti-du-travail)
 * [Maquette du projet](https://github.com/ArnaudW29/projetDEV3/wiki/Maquette)
-* [Nos différents choix](https://github.com/ArnaudW29/projetDEV3/wiki/Choix)
+* [Nos différents choix](https://github.com/ArnaudW29/projetDEV3/wiki/Nos-différents-choix)
 
 **Cahier des charges**
 
