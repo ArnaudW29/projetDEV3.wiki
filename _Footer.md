@@ -1,1 +1,0 @@
-* [N. DAXHELET](https://github.com/nicodax), [G. DELANNOIT](https://github.com/TheGregouze), [A. WAETERMANS](https://github.com/ArnaudW29), [S. BOTTY ](https://github.com/SebastienBotty)
