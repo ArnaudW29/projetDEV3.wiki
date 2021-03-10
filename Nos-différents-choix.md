@@ -14,5 +14,6 @@ La première raison de ce choix est que le langage javascript a été bien plus 
 <li>Une documentation très étoffée qui permet aux développeurs de trouver toutes les informations nécessaires rapidement.</li>
 <li>Une grande communauté, qui permet toujours de pouvoir poser des questions en cas de blocage.</li>
 </ul>
+
 * ### Choix de base de donnés
    Nous avons choisi de partir sur **_MangoDB_**.
