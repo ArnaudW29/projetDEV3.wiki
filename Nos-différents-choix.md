@@ -15,5 +15,7 @@ La première raison de ce choix est que le langage javascript a été bien plus 
 <li>Une grande communauté, qui permet toujours de pouvoir poser des questions en cas de blocage.</li>
 </ul>
 
+De plus, même si React est toujours plus présent que Angular sur github, il y aurait déjà plus de 54 000 projet l'ayant utilisé (et ces chiffres ont probablement du gonfler depuis l'enquête).
+
 * ### Choix de base de donnés
-   Nous avons choisi de partir sur **_MangoDB_**.
+   Sans surprise, notre logiciel de BDD sera donc **_MangoDB_**.  Le gros avantage de MongoDB par rapport au SQL, c'est sa capacité à gérer des systèmes de données complexes. On peux avoir des listes, des objets encapsulés sans avoir de soucis. Ce fonctionnement facilite grandement le développement d'applications qui gèrent beaucoup de données.
