@@ -1,1 +1,1 @@
-<img src="FRONTEND/IMG/Schemafichier.pdf">
+<img src="FRONTEND/IMG/Schema structure fichiers.png">
