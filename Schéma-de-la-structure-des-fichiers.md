@@ -1,1 +1,1 @@
-<img src="projetDEV3/FRONTEND/IMG/Schema structure fichiers.png">
+<img src="https://imgur.com/a/QkpCorR">
