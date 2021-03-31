@@ -8,6 +8,8 @@
 * [Maquette du projet](https://github.com/ArnaudW29/projetDEV3/wiki/Maquette)
 * [Nos différents choix](https://github.com/ArnaudW29/projetDEV3/wiki/Nos-différents-choix)
 * [Structure des fichiers](https://github.com/ArnaudW29/projetDEV3/wiki/Sch%C3%A9ma-de-la-structure-des-fichiers)
+* [Rest API](https://github.com/ArnaudW29/projetDEV3/wiki/Rest-API)
+
 
 **Cahier des charges**
 
