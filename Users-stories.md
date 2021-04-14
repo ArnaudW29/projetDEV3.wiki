@@ -1,5 +1,3 @@
-
-
 <h1>Users stories:</h1>
 <h4>
 <code>US1</code> En tant qu’utilisateur j’aimerais avoir accès à une page d’accueil me permettant de voir la liste des jeux.
