@@ -22,6 +22,9 @@ Les routes /admin/validate/[:id] valide un report utilisateur
 
 ## Utilisateurs
 
+### Données utilisateur
+la route /users/[:id] renvoie les données utilisateurs associées au user_id spécifié sous forme d'objet
+
 ### Usernames [GET]
 La route /users/[:id] renvoie le nom d'utilisateur associé au user_id spécifié sous forme de chaîne de caractère
 
