@@ -33,3 +33,6 @@ Les routes /users/new-record/[jeu]/[:id] mettent a jour le meilleur score de l'u
 
 ### Déposer une plainte [POST]
 La route /users/new-report/[sait pas trop comment implémenter ça] permet de poster un nouveau report utilisateur
+
+### Résultats d'une partie [POST]
+La route /users/new-game/[pareil, sait pas exactement comment l'agencer] permet de tenir compte des résultats d'une partie
