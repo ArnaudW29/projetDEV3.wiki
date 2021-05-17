@@ -9,7 +9,13 @@ La page d'accueil (dashboard) est composée de trois éléments :
 * Une sidebar : celle-ci est aussi commune à chaque page
 * Le dashboard a proprement parler
 
+Utilisateur connecté :
+
 <p align="center">[[assets/IMG/dashboard.png]]</p>
+
+Visiteur non connecté :
+
+<p align="center">[[assets/IMG/dashboard-user-not-connected.png]]</p>
 
 <h2>Dashboard</h2>
 
