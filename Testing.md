@@ -14,3 +14,24 @@ Non testés :
 * register service
 * sidebar service
 
+Code Coverage :
+
+<p align="center">[[assets/IMG/front-end-code-coverage.png]]</p>
+
+cfr dossier /coverage dans la structure du projet pour plus d'informations sur les tests effectués
+
+<h2>Backend</h2>
+
+Utilisation de mocha ```npm install --save mocha``` pour lancer les tests unitaires du serveur express
+
+La majorité des routes de l'API sont testées
+
+Non testées :
+* Les routes images (GET game icon et GET game image)
+* Les routes associées au login et au register
+
+L'implémentation et l'interaction avec la base de donnée MongoDB n'est pas testée.
+
+Code coverage :
+
+<p align="center">[[assets/IMG/back-end-code-coverage.png]]</p>
