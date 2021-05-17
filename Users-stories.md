@@ -9,6 +9,8 @@ La page d'accueil (dashboard) est composée de trois éléments :
 * Une sidebar : celle-ci est aussi commune à chaque page
 * Le dashboard a proprement parler
 
+<p align="center">[[assets/IMG/dashboard.png]]</p>
+
 <h2>Dashboard</h2>
 
 Ce dernier propose de cliquer sur 4 icônes différentes (une par jeu: Morpion, 421, Puissance 4 et Gratic Phones).
