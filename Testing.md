@@ -30,7 +30,7 @@ Non testées :
 * Les routes images (GET game icon et GET game image)
 * Les routes associées au login et au register
 
-L'implémentation et l'interaction avec la base de donnée MongoDB n'est pas testée.
+L'implémentation et l'interaction avec la base de donnée MongoDB n'est pas testée. Les middlewares ne sont pas testés non plus.
 
 Code coverage (utilisation de nyc ```npm i --save-dev nyc``` pour récupérer les détails) : 
 
