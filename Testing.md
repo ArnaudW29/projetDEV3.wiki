@@ -1,6 +1,6 @@
 <h2>Frontend</h2>
 
-Utilisation de la commande native ng test pour lancer karma et executer les fichiers sepc.ts.
+Utilisation de la commande native ```ng test``` pour lancer karma et executer les fichiers sepc.ts.
 
 Nous avons décidé de ne tester que les services
 
@@ -22,7 +22,7 @@ cfr dossier /coverage dans la structure du projet pour plus d'informations sur l
 
 <h2>Backend</h2>
 
-Utilisation de mocha ```npm install --save mocha``` pour lancer les tests unitaires du serveur express
+Utilisation de la commande native ```npm test``` pour lancer mocha (```npm install --save mocha```) et executer les tests unitaires.
 
 La majorité des routes de l'API sont testées
 
@@ -32,6 +32,6 @@ Non testées :
 
 L'implémentation et l'interaction avec la base de donnée MongoDB n'est pas testée.
 
-Code coverage :
+Code coverage (utilisation de nyc ```npm i --save-dev nyc``` pour récupérer les détails) : 
 
 <p align="center">[[assets/IMG/back-end-code-coverage.png]]</p>
