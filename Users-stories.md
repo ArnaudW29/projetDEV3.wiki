@@ -67,6 +67,8 @@ Trois services sont nécessaires au fonctionnement du dashboard :
     * Récupérer le leaderboard du jeu actif (par exemple : https://devgames3.herokuapp.com/leaderboard/421)
 * admin.service : permet d'effectuer une requête à l'API pour récupérer la liste des reports utilisateur non traités (https://devgames3.herokuapp.com/admin/reports)
 
+Aucune des requêtes API ne devrait échouer. En effet seule la requête pour récupérer l'email de l'utilisateur pourrait échouer (en cas de nom d'utilisateur inconnu), mais le nom d'utilisateur est enregistré sur base de l'input de la page login (user story 5) en cas de connexion réussie, et donc de couple username/password existant.
+
 </details>
 <h4>
 <code>US2</code> En tant que visiteur, j’aimerais avoir accès à une description des jeux proposés.
