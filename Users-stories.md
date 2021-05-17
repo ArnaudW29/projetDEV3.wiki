@@ -19,13 +19,13 @@ Visiteur non connecté :
 
 <h2>Dashboard</h2>
 
-Ce dernier propose de cliquer sur 4 icônes différentes (une par jeu: Morpion, 421, Puissance 4 et Gratic Phones). (par exemple https://devgames3.herokuapp.com/images/game_icon/puissance4)
+Ce dernier propose de cliquer sur 4 icônes différentes (une par jeu: Morpion, 421, Puissance 4 et Gratic Phones).
 
 Lorsqu'un jeu est sélectionné, une nouvelle carte (game-expanded) apparaît en dessous des icônes. Cette carte Comporte quatre éléments : 
 
 * Le titre du jeu sélectionné
-* l'image du jeu sélectionné (par exemple https://devgames3.herokuapp.com/images/games/garticPhones)
-* La description du jeu sélectionné (par exemple https://devgames3.herokuapp.com/description/morpion)
+* l'image du jeu sélectionné
+* La description du jeu sélectionné
 * Un bouton
 
 Si un utilisateur est connecté sur l'application web, le bouton de game-expanded propose a l'utilisateur de jouer au jeu sélectionné.
@@ -52,9 +52,20 @@ Aligné à droite peuvent se trouver deux ensembles de boutons :
 La Sidebar est activable uniquement dans le cas où l'utilisateur actif est connecté.
 
 Elle présente trois sections : 
-* La carte de profil qui reprend les informations principales de l'utilisateur connecté (username, image et email). Seul l'email est récupéré au près de l'api : par exemple https://devgames3.herokuapp.com/users/email/Dax
-* Si un jeu est sélectionné dans le dashboard : la carte de leaderboard qui affiche les meilleurs scores de la communauté pour le jeu sélectionné (par exemple : https://devgames3.herokuapp.com/leaderboard/421)
-* Si l'utilisateur connecté est administrateur : la carte des logs administratifs qui affiche la liste des reports utilisateur non traités (https://devgames3.herokuapp.com/admin/reports)
+* La carte de profil qui reprend les informations principales de l'utilisateur connecté (username, image et email)
+* Si un jeu est sélectionné dans le dashboard : la carte de leaderboard qui affiche les meilleurs scores de la communauté pour le jeu sélectionné 
+* Si l'utilisateur connecté est administrateur : la carte des logs administratifs qui affiche la liste des reports utilisateur non traités
+
+<h2>Services</h2>
+
+Trois services sont nécessaires au fonctionnement du dashboard : 
+* user.service : permet aux composant qui forment le dashboard, le header et la sidebar de savoir immédiatement si un utilisateur est connecté. Permet également d'effectuer une requête à l'API pour récupérer l'email de l'utilisateur connecté (par exemple https://devgames3.herokuapp.com/users/email/Dax)
+* active-game.service : permet aux composant qui forment le dashboard et la sidebar de savoir immédiatement quel jeu est sélectionné (if any). Permet également d'effectuer différentes requêtes à l'API : 
+    * Récupérer l'icône du jeu actif (par exemple https://devgames3.herokuapp.com/images/game_icon/puissance4)
+    * Récupérer l'image du jeu actif (par exemple https://devgames3.herokuapp.com/images/games/garticPhones)
+    * Récupérer la description du jeu actif (par exemple https://devgames3.herokuapp.com/description/morpion)
+    * Récupérer le leaderboard du jeu actif (par exemple : https://devgames3.herokuapp.com/leaderboard/421)
+* admin.service : permet d'effectuer une requête à l'API pour récupérer la liste des reports utilisateur non traités (https://devgames3.herokuapp.com/admin/reports)
 
 </details>
 <h4>
