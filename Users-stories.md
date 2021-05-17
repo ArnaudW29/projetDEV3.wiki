@@ -69,6 +69,16 @@ Trois services sont nécessaires au fonctionnement du dashboard :
 
 Aucune des requêtes API ne devrait échouer. En effet seule la requête pour récupérer l'email de l'utilisateur pourrait échouer (en cas de nom d'utilisateur inconnu), mais le nom d'utilisateur est enregistré sur base de l'input de la page login (user story 5) en cas de connexion réussie, et donc de couple username/password existant.
 
+<h2>Testing<h2>
+
+Seuls les services sont testés.
+
+Utilisation de HttpClientTestingModule et HttpTestingController pour simuler les requêtes API et tester ces fonctions.
+
+Toutes les fonctions y sont testées à l'exception de quelques unes dans le service user : 
+* getUsername() : oneliner, peu utile de le tester
+* setUsername(username), setAdminStatus(status) : je n'ai pas trouvé la méthode pour tester des observables
+
 </details>
 <h4>
 <code>US2</code> En tant que visiteur, j’aimerais avoir accès à une description des jeux proposés.
