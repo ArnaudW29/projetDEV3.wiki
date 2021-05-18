@@ -4,7 +4,6 @@ Nous avons également pensé le projet et fait les users stories. Nous allons fa
 coach Xavier Dubruille.
 
 <h1>Deuxième étape: Programmation.</h1>
-A venir.
-
+Chacun programme son User Story personnel
 <h1>Troisième étape: Présentation finale.</h1>
-Nous allons présenter le projet et le finaliser le (date ?).
+Nous allons présenter le projet et le finaliser le vendredi 11 juin 2021 (11/06/21).
