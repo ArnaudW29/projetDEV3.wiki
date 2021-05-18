@@ -114,6 +114,11 @@ Tous les champs ont un besoin d'être remplis pour pouvoir envoyer le formulaire
 * user.service permet aux composant qui forment le dashboard, le header et la sidebar de savoir immédiatement si un utilisateur est connecté.
 * register.service permet au bon fonctionnement du formulaire,Permet également d'effectuer différente requête à l'API :
     * Encoder les comptes dans la base de donnée ( via l'adresse :  https://devgames3.herokuapp.com/sendReg) 
+## Testing
+
+Seuls les services sont testés.
+
+Utilisation de HttpClientTestingModule et HttpTestingController pour simuler les requêtes API et tester ces fonctions.
 
 </details>
 <h4>
