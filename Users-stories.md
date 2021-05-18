@@ -91,7 +91,18 @@ Toutes les fonctions y sont testées à l'exception de quelques unes dans le ser
 <h4>
 <code>US4</code> En tant que visiteur, j’aimerais pouvoir créer un compte afin de pouvoir accéder au contenu du site.
 </h4>
-<details></details>
+<details>
+
+Visiteur non connecté :
+
+<p><img src="https://imgur.com/a/sZf9mdA" alt="Visiteur non connecté" width="750"/></p>
+On peux voir le "Register" pour accéder a la page.
+
+Utilisateur connecté :
+
+<p align="center">[[assets/IMG/dashboard.png]]</p>
+On peux voir que le "Register" n'est plus disponible, car nous sommes connecté.
+</details>
 <h4>
 <code>US5</code> En tant qu’utilisateur, j’aimerais pouvoir me connecter à mon compte afin d’y avoir accès.
 </h4>
