@@ -113,7 +113,7 @@ Tous les champs ont un besoin d'être remplis pour pouvoir envoyer le formulaire
 2 services sont nécessaires au fonctionnement de la page register :
 * user.service permet aux composant qui forment le dashboard, le header et la sidebar de savoir immédiatement si un utilisateur est connecté.
 * register.service permet au bon fonctionnement du formulaire,Permet également d'effectuer différente requête à l'API :
-* Encoder les comptes dans la base de donnée ( via l'adresse :  https://devgames3.herokuapp.com/sendReg) 
+    * Encoder les comptes dans la base de donnée ( via l'adresse :  https://devgames3.herokuapp.com/sendReg) 
 
 </details>
 <h4>
