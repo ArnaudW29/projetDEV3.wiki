@@ -105,7 +105,7 @@ On peux voir que le "Register" n'est plus disponible, car nous sommes connecté.
 * Mots de passe de 6 caractères mini et 30 caractères max
 * Email aucune limite de caractères mais détection du signe arobase 
 * Username de 20 caractères maximal
-<br>
+
 Tous les champs ont un besoin d'être remplis pour pouvoir envoyer le formulaire.
 ## Spécificité 
 * Possibilité de cacher le mots de passe ou pas grace a l'icone d'oeil
