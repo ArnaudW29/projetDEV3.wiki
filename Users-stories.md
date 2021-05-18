@@ -94,14 +94,27 @@ Toutes les fonctions y sont testées à l'exception de quelques unes dans le ser
 <details>
 
 Visiteur non connecté :
-
-<p><img src="https://imgur.com/a/sZf9mdA" alt="Visiteur non connecté" width="750"/></p>
+<p><img src="https://imgur.com/jahzVRT.jpg" alt="Visiteur non connecté" width="750"/></p>
 On peux voir le "Register" pour accéder a la page.
-
+<br>
 Utilisateur connecté :
-
-<p align="center">[[assets/IMG/dashboard.png]]</p>
+<p><img src="https://imgur.com/i2tOSGL.jpg" alt="Visiteur connecte" width="750"/> </p>
 On peux voir que le "Register" n'est plus disponible, car nous sommes connecté.
+
+## Mise en place de la détection d'erreurs
+* Mots de passe de 6 caractères mini et 30 caractères max
+* Email aucune limite de caractères mais détection du signe arobase 
+* Username de 20 caractères maximal
+<br>
+Tous les champs ont un besoin d'être remplis pour pouvoir envoyer le formulaire.
+## Spécificité 
+* Possibilité de cacher le mots de passe ou pas grace a l'icone d'oeil
+## Services 
+2 services sont nécessaires au fonctionnement de la page register :
+* user.service permet aux composant qui forment le dashboard, le header et la sidebar de savoir immédiatement si un utilisateur est connecté.
+* register.service permet au bon fonctionnement du formulaire,Permet également d'effectuer différente requête à l'API :
+* Encoder les comptes dans la base de donnée ( via l'adresse :  https://devgames3.herokuapp.com/sendReg) 
+
 </details>
 <h4>
 <code>US5</code> En tant qu’utilisateur, j’aimerais pouvoir me connecter à mon compte afin d’y avoir accès.
