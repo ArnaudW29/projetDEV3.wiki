@@ -129,6 +129,7 @@ Utilisation de HttpClientTestingModule et HttpTestingController pour simuler les
 </h4>
 <details>
 
+<<<<<<< HEAD
 Visiteur non connecté :
 <p align="center">[[assets/IMG/login.png]]</p><p align="center">[[assets/IMG/login.png]]</p>
 <br>
@@ -154,6 +155,9 @@ Seuls les services sont testés.
 
 Utilisation de HttpClientTestingModule et HttpTestingController pour simuler les requêtes API et tester ces fonctions.
 
+=======
+<p align="center">[[assets/IMG/login.png]]</p>
+>>>>>>> master
 
 </details>
 <h4>
