@@ -20,6 +20,6 @@
 **Liens utiles**
 
 * [Trello](https://trello.com/b/O5he4neA/projet-dev3)
-* [Clockify](https://github.com/ArnaudW29/projetDEV3/wiki/Clockify)
+* [Clockify](https://clockify.me/projects/6023a017f20f33202597bc65/edit#status)
 * [Postman](https://github.com/ArnaudW29/projetDEV3/wiki/Rest-API)
 * [Application](https://devgames3.herokuapp.com/)
