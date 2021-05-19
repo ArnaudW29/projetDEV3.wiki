@@ -101,6 +101,9 @@ Utilisateur connecté :
 <p><img src="https://imgur.com/i2tOSGL.jpg" alt="Visiteur connecte" width="750"/> </p>
 On peux voir que le "Register" n'est plus disponible, car nous sommes connecté.
 
+On peut avoir accès au register grâce à un lien se trouvant sur la page login servant à se connecter:
+<p align="center">[[assets/IMG/login.png]]</p>
+
 ## Mise en place de la détection d'erreurs
 * Mots de passe de 6 caractères mini et 30 caractères max
 * Email aucune limite de caractères mais détection du signe arobase 
@@ -126,7 +129,31 @@ Utilisation de HttpClientTestingModule et HttpTestingController pour simuler les
 </h4>
 <details>
 
-<p align="center">[[assets/IMG/dashboard-user-not-connected.png]]</p>
+Visiteur non connecté :
+<p align="center">[[assets/IMG/login.png]]</p><p align="center">[[assets/IMG/login.png]]</p>
+<br>
+Utilisateur connecté :
+<p align="center">[[assets/IMG/login.png]]</p><p align="center">[[assets/IMG/utilisateurconnecte.png]]</p>
+On peux voir que le "Register" n'est plus disponible, car nous sommes connecté.
+
+On peut avoir accès au login grâce à un lien se trouvant sur la page register servant à s'enregistrer sur le site:
+<p align="center">[[assets/IMG/register.png]]</p>
+
+## Mise en place de la détection d'erreurs
+* Username inexistant, pas enregistré dans la base de données.
+* Mot de passe incorrect, pas lié à l'username entré.
+
+## Spécificité 
+* Lien menant à la page register.
+## Services 
+ service est nécessaire au fonctionnement de la page login :
+* user.service permet aux composant qui forment le dashboard, le header et la sidebar de savoir immédiatement si un utilisateur est connecté. 
+## Testing
+
+Seuls les services sont testés.
+
+Utilisation de HttpClientTestingModule et HttpTestingController pour simuler les requêtes API et tester ces fonctions.
+
 
 </details>
 <h4>
