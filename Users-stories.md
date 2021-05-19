@@ -124,7 +124,11 @@ Utilisation de HttpClientTestingModule et HttpTestingController pour simuler les
 <h4>
 <code>US5</code> En tant qu’utilisateur, j’aimerais pouvoir me connecter à mon compte afin d’y avoir accès.
 </h4>
-<details></details>
+<details>
+
+<p align="center">[[assets/IMG/dashboard-user-not-connected.png]]</p>
+
+</details>
 <h4>
 <code>US6</code> En tant qu’utilisateur, j’aimerais pouvoir jouer au 421.
 </h4>
