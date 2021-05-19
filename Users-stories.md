@@ -128,8 +128,6 @@ Utilisation de HttpClientTestingModule et HttpTestingController pour simuler les
 <code>US5</code> En tant qu’utilisateur, j’aimerais pouvoir me connecter à mon compte afin d’y avoir accès.
 </h4>
 <details>
-
-<<<<<<< HEAD
 Visiteur non connecté :
 <p align="center">[[assets/IMG/login.png]]</p><p align="center">[[assets/IMG/login.png]]</p>
 <br>
