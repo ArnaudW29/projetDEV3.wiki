@@ -126,7 +126,7 @@ Utilisation de HttpClientTestingModule et HttpTestingController pour simuler les
 </h4>
 <details>
 
-<p align="center">[[assets/IMG/dashboard-user-not-connected.png]]</p>
+<p align="center">[[assets/IMG/login.png]]</p>
 
 </details>
 <h4>
