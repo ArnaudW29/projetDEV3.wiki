@@ -97,6 +97,7 @@ Visiteur non connecté :
 <p><img src="https://imgur.com/jahzVRT.jpg" alt="Visiteur non connecté" width="750"/></p>
 On peux voir le "Register" pour accéder a la page.
 <br>
+
 Utilisateur connecté :
 <p><img src="https://imgur.com/i2tOSGL.jpg" alt="Visiteur connecte" width="750"/> </p>
 On peux voir que le "Register" n'est plus disponible, car nous sommes connecté.
