@@ -134,7 +134,7 @@ Visiteur non connecté :
 <br>
 Utilisateur connecté :
 <p align="center">[[assets/IMG/utilisateurconnecte.png]]</p>
-On peux voir que le "Register" n'est plus disponible, car nous sommes connecté.
+On peux voir que le "Login" n'est plus disponible, car nous sommes connecté.
 
 On peut avoir accès au login grâce à un lien se trouvant sur la page register servant à s'enregistrer sur le site:
 <p align="center">[[assets/IMG/register.png]]</p>
