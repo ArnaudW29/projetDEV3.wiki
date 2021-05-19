@@ -95,12 +95,12 @@ Toutes les fonctions y sont testées à l'exception de quelques unes dans le ser
 
 Visiteur non connecté :
 <p><img src="https://imgur.com/jahzVRT.jpg" alt="Visiteur non connecté" width="750"/></p>
-On peux voir le "Register" pour accéder a la page.
+On peux voir le "Login" pour accéder a la page.
 <br>
 
 Utilisateur connecté :
 <p><img src="https://imgur.com/i2tOSGL.jpg" alt="Visiteur connecte" width="750"/> </p>
-On peux voir que le "Register" n'est plus disponible, car nous sommes connecté.
+On peux voir que le "Login" n'est plus disponible, car nous sommes connecté.
 
 On peut avoir accès au register grâce à un lien se trouvant sur la page login servant à se connecter:
 <p align="center">[[assets/IMG/login.png]]</p>
