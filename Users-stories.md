@@ -155,7 +155,6 @@ Seuls les services sont testés.
 Utilisation de HttpClientTestingModule et HttpTestingController pour simuler les requêtes API et tester ces fonctions.
 
 =======
-<p align="center">[[assets/IMG/login.png]]</p>
 >>>>>>> master
 
 </details>
