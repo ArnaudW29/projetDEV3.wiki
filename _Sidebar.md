@@ -19,7 +19,7 @@
 
 **Liens utiles**
 
-* [Trello](https://github.com/ArnaudW29/projetDEV3/wiki/Trello)
+* [Trello](https://trello.com/b/O5he4neA/projet-dev3)
 * [Clockify](https://github.com/ArnaudW29/projetDEV3/wiki/Clockify)
 * [Postman](https://github.com/ArnaudW29/projetDEV3/wiki/Rest-API)
 * [Application](https://devgames3.herokuapp.com/)
