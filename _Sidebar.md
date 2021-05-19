@@ -21,5 +21,5 @@
 
 * [Trello](https://trello.com/b/O5he4neA/projet-dev3)
 * [Clockify](https://clockify.me/projects/6023a017f20f33202597bc65/edit#status)
-* [Postman](https://github.com/ArnaudW29/projetDEV3/wiki/Rest-API)
+* [Postman](https://www.postman.com/daxxramass/workspace/devgames/overview)
 * [Application](https://devgames3.herokuapp.com/)
