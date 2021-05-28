@@ -20,9 +20,7 @@ Utilisé pour tester nos routes répertorier les routes API<br>
 ### GitKakren
 Cet outil permet une utilisation plus facile de git pour push/pull/commit, etc etc
 
+### Git Flow
+Ce workflow nous permet de séparer notre branche principale (_main_), utilisée pour la publication des release, de notre branche de développement (_develop_)
 
-
-
-
-
- 
+L'outil offre de nombreuses autres possibilités, via les _features_ et les _hotfixes_, que nous n'avons pas utilisé. Un projet de l'envergure du nôtre ne nécessite pas tant de complexité dans l'organisation de ses branches
