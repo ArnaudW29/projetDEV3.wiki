@@ -13,6 +13,7 @@
 * https://www.youtube.com/watch?v=LXErOsejHdc
 * https://www.youtube.com/watch?v=rOfT83_eKWk
 * https://www.jenniferbland.com/saving-data-to-mongodb-database-from-node-js-application-tutorial/
+* https://www.geeksforgeeks.org/signup-form-using-nodejs-and-mongodb/
 
 #### Pour nos routes API, nos références ont été:
 * https://www.youtube.com/watch?v=vLvNr3Wa5YI
