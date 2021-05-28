@@ -1,5 +1,5 @@
 ## Collaboration 
-Afin de répartir les différente tâches présentes dans le projet, nous avons utilisé le site trello. Les US y ont toutes été mises dans des colonnes de type "Kanban" sous forme de ticket, chaque membre choisissait lesquelles il voulait faire et s'y inscrivait. En fonction de l'état du ticket, celui-cli étaot déplace dans "A faire" , "En cours" , "Préview" ou bien "Terminé". Une fois par semaine, généralement la veille du coaching , nous nous réunissions pour : 
+Afin de répartir les différente tâches présentes dans le projet, nous avons utilisé le site trello. Les US y ont toutes été mises dans des colonnes de type "Kanban" sous forme de ticket, chaque membre choisissait lesquelles il voulait faire et s'y inscrivait. En fonction de l'état du ticket, celui-ci étaot déplace dans "A faire" , "En cours" , "Préview" ou bien "Terminé". Une fois par semaine, généralement la veille du coaching , nous nous réunissions pour : 
 <ul>
 <li> Faire part des autres membres de l'avancement de chacun</li>
 <li> Préparer le coaching ayant lieu le lendemain</li>
