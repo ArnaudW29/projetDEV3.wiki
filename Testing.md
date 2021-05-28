@@ -16,7 +16,9 @@ Non testés :
 
 Code Coverage :
 
-```ng test --no-watch --code-coverage```
+```
+ng test --no-watch --code-coverage
+```
 
 <p align="center">[[assets/IMG/front-end-code-coverage.png]]</p>
 
