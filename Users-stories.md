@@ -201,7 +201,28 @@ Utilisation de HttpClientTestingModule et HttpTestingController pour simuler les
 <h4>
 <code>US16</code> En tant qu’utilisateur, j’aimerais pouvoir communiquer avec mon adversaire pendant la partie.
 </h4>
-<details></details>
+<details>
+<h1> Spécificités</h1>
+<ul>
+<li>En arrivant sur le site, le chat n'est pas visible par l'utilisateur. Il lui faut cliquer sur une des icones de jeux pour pouvoir rejoindre le chat associé au jeu sélectionné.</li>
+<li> Une fois un chat rejoint, le visiteur se voit recevoir un pseudo "Guest" suivi d'un nombre aléatoire afin de pouvoir quand même être reconnu par les autres utilisateurs.</li>
+<li> Il a la possibilité de rejoindre les différents salons et de parler dedans.</li>
+<li> Un message prévient lors de l'arrivée ou du départ de quelqu'un dans un salon. </li>
+<li>En changeant de salon, la "fenêtre de texte" se vide.</li><li> Il est impossible d'envoyer un message vide.</li>
+<li> Les utilisateurs d'un salon ne voient pas les messages envoyés dans les autres salons</li>
+<li>Quand l'utilisateur se connecte à son compte, le Guest est remplace par son pseudo </li>
+</ul>
+<h1> Services utilisés </h1>
+<ul
+<li> User.service</li>
+Le user.service est appelé une première fois au chargement de la page, s'il ne retourne pas de pseudo, un guest est attribué
+Il est à nouveau appelé quand l'utilisateur se connecte à son compte pour obtenir le pseudo et l'utiliser dans le chat textuel
+<li> active-game.service</li>
+Utiliser pour changer de salon à chaque fois que l'utilisateur clique sur une icône de jeux
+</ul>
+
+Petite vidéo de présentation : https://youtu.be/gm5C5q-SaCE
+</details>
 <h4>
 <code>US17</code> En tant qu’administrateur, j’aimerais pouvoir sanctionner les personnes ayant un mauvais comportement.
 </h4>
