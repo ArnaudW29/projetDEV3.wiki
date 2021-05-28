@@ -27,6 +27,9 @@ La troisième, "users", contient:
 <li>le password (varchar)</li>
 <li>l'email (varchar)</li>
 <li>le statut admin (boolean)</li>
+<li>le nombre de signalement (integer)</li>
+<li>le statut blacklist/whitelist (boolean)</li>
+<li>le record effectué sur chaque jeu (integer)</li>
 </ul>
 <br>
 <details><img src=https://imgur.com/6eDSAFG.png></details></p>
