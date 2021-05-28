@@ -194,7 +194,7 @@ Crée un utilisateur
 }
 ```
 
-<code>POST /login/userpsw</code>
+<code>POST users/login/userpsw</code>
 
 Vérifie l'existence d'un utilisateur
 
