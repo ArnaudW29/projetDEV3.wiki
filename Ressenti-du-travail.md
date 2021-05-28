@@ -1,8 +1,5 @@
 ## Arnaud
-Mon ressenti c'est que ca a été vraiment dur a ce faire la main a Angular, pas beaucoup de tuto/vidéo/aide à jour disponible sur internet selon moi
-mais je vois bien qu'Angular est très puissant et rapide une fois qu'on a la main ! 
-Pour MongoDB j'ai trouvé ca vraiment facile d'utilisation le seul point négatif c'est l'installation sur notre machine ainsi que sur Heroku notre serveur.
-Au niveau de l'ensemble du projet, je n'ai pas eu beaucoup de régularité et de motivation, je tenais a m'excuser au près de mes collègues.
+Mon ressenti c'est que ça a été vraiment dur à se faire la main à Angular, pas beaucoup de tuto/vidéo/aide à jour disponible sur Internet selon moi mais je vois bien qu'Angular est très puissant et rapide une fois qu'on a la main ! Pour MongoDB, j'ai trouvé ça vraiment facile d'utilisation le seul point négatif, c'est l'installation sur notre machine ainsi que sur Heroku notre serveur. Au niveau de l'ensemble du projet, je n'ai pas eu beaucoup de régularité et de motivation, je tenais à m'excuser auprès de mes collègues.
 
 ## Nicolas  
 Autant j'ai apprécié apprendre à travailler comme un développeur fullstack, autant la gestion du projet a été un calvaire. Entre moi qui ne me suis manifesté que plusieurs semaines après le début du quadrimestre et ceux qui ont disparu en fin de quadrimestre, l'esprit d'équipe en a pris un coup ! 
