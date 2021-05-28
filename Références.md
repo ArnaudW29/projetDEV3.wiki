@@ -8,3 +8,4 @@ https://stackoverflow.com/questions/31468473/how-to-get-socket-io-number-of-clie
 https://angular.io/tutorial/toh-pt4 <br>
 https://angular.io/api/core/Component <br>
 https://www.youtube.com/watch?v=1BfCnjr_Vjg <br>
+Nico
