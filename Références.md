@@ -70,3 +70,4 @@
 * https://www.djamware.com/post/5a0673c880aca7739224ee21/mean-stack-angular-5-crud-web-application-example
 * https://thinkster.io/tutorials/mean-stack
 * https://stackoverflow.com/ (énormément !)
+* https://danielkummer.github.io/git-flow-cheatsheet/
