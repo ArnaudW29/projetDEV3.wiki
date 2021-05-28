@@ -2,7 +2,7 @@
 
 
 # Sébastien:
-https://socket.io/docs/v4/server-instance/
+https://socket.io/docs/v4/server-instance/ <br>
 https://socket.io/docs/v4/client-socket-instance/
 https://stackoverflow.com/questions/31468473/how-to-get-socket-io-number-of-clients-in-room?answertab=active#tab-top
 https://angular.io/tutorial/toh-pt4
