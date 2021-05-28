@@ -12,7 +12,7 @@
 * [Database](https://github.com/ArnaudW29/projetDEV3/wiki/Database)
 * [Références](https://github.com/ArnaudW29/projetDEV3/wiki/R%C3%A9f%C3%A9rences)
 * [Sécurité](https://github.com/ArnaudW29/projetDEV3/wiki/Sécurité)
-* [Workflow](https://github.com/ArnaudW29/projetDEV3/wiki/Workflow)
+* [Fonctionnement du groupe](https://github.com/ArnaudW29/projetDEV3/wiki/Fonctionnement-du-groupe)
 
 
 **Cahier des charges**
