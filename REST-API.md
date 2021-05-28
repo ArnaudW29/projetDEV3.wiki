@@ -190,8 +190,7 @@ Crée un utilisateur
     "scoreGame1": 0,
     "scoreGame2": 0,
     "scoreGame3": 0,
-    "scoreGame4": 0,
-    "__v": 0
+    "scoreGame4": 0
 }
 ```
 
