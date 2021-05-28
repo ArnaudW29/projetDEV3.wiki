@@ -10,10 +10,23 @@ La première, "games", contient:
 <li>le classement (sous forme d'objet) avec les pseudos des utilisateurs (varchar) et leurs scores (integer)</li>
 </ul>
 <br>
-<img src=https://imgur.com/DbYQbeA.png></p>
+<details><img src=https://imgur.com/DbYQbeA.png></p></details>
 <p>
-La secondes, "reports", contient les IDs du joueur qui signale et qui est signalés ainsi que leurs usernames et un boolean de validation du ticket pour l'administrateur.
-<br><img src=https://imgur.com/JthXfdE.png></p>
+La secondes, "reports", contient:
+<ul>
+<li>les IDs du joueur qui signale et qui est signalé (varchar)</li> 
+<li>les usernames du joueur qui signale et qui est signalé (varchar)</li>
+<li>la validation du ticket pour l'administrateur (boolean)</li>
+</ul>
+<br>
+<details><img src=https://imgur.com/JthXfdE.png></details></p>
 <p>
-La troisième, "users", contient le username, le password, l'email, le statut admin.
-<br><img src=https://imgur.com/6eDSAFG.png></p>
+La troisième, "users", contient:
+<ul>
+<li>le username (varchar)</li>
+<li>le password (varchar)</li>
+<li>l'email (varchar)</li>
+<li>le statut admin (boolean)</li>
+</ul>
+<br>
+<details><img src=https://imgur.com/6eDSAFG.png></details></p>
