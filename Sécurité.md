@@ -1,6 +1,14 @@
 Après nous être renseignés sur le fonctionnement de heroku, nous avons conclu qu'il n'était pas nécessaire de mettre en place un serveur https en place. En effet, heroku prodigue des services SSL et permet par défaut d'utiliser https.
 
 ## Frontend
+Pour le FrontEnd, nous n'avons pas beaucoup de sécurité, mais nous utilisons quand même des validators pour le formulaire de création de compte afin de ne pas avoir par exemple des mots de passe ou nom de compte de 1 caractère ou des adresses e-mail non-conforme et il est aussi impossible d'envoyer un formulaire vide.  
+> ##### Voici la liste des conditions (Validators) : 
+> * nom de compte obligatoire
+> * nom de compte de maximum 20 caractères
+> * mots de passe obligatoire
+> * mots de passe de 6 caractères minimum et 30 maximum
+> * email obligatoire 
+> * email conforme (avec @ et .com/be/fr etc)
 
 ## Backend
 
