@@ -10,6 +10,7 @@
 * [REST API](https://github.com/ArnaudW29/projetDEV3/wiki/REST-API)
 * [Manuel d'installation](https://github.com/ArnaudW29/projetDEV3/wiki/Manuel-d%27installation)
 * [Database](https://github.com/ArnaudW29/projetDEV3/wiki/Database)
+* [Références](https://github.com/ArnaudW29/projetDEV3/wiki/R%C3%A9f%C3%A9rences)
 
 
 **Cahier des charges**
