@@ -1,5 +1,5 @@
 ## Voici les différents sites qui nous ont été utiles dans la réalisation de notre projet
-Pour mongoDB nos références on été : 
+Pour mongoDB, nos références ont été : 
 * https://www.youtube.com/watch?v=pWbMrx5rVBE&
 * https://www.youtube.com/watch?v=AscNhf4IKAA
 * https://www.youtube.com/watch?v=ulRY_SePdEs
