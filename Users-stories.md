@@ -185,10 +185,7 @@ Utilisation de HttpClientTestingModule et HttpTestingController pour simuler les
 <h4>
 <code>US12</code> En tant qu’utilisateur, j’aimerais pouvoir jouer une partie privée avec un ami.
 </h4>
-<details>En arrivant sur le site, le chat n'est pas visible par l'utilisateur. Il lui faut cliquer sur une des icones de jeux pour pouvoir rejoindre le chat associé au jeu sélectionné. Une fois un chat rejoint, le visiteur se voit recevoir un pseudo "Guest" suivi d'un nombre aléatoire afin de pouvoir quand même être reconnu par les autres utilisateurs. Il a la possibilité de rejoindre les différents salons et de parler dedans. Un message prévient lors de l'arrivée ou du départ de quelqu'un dans un salon. En changeant de salon, la "fenêtre de texte" se vide. Il est impossible d'envoyer un message vide. Les utilisateurs d'un salon ne voient pas les messages envoyés dans les autres salons
-Quand l'utilisateur se connecte à son compte, le Guest est remplace par son pseudo 
-<videos src="https://youtu.be/gm5C5q-SaCE">
-</details>
+<details></details>
 <h4>
 <code>US13</code> En tant qu’utilisateur, j’aimerais pouvoir jouer en ligne contre des inconnus afin de gagner du elo.
 </h4>
@@ -204,7 +201,10 @@ Quand l'utilisateur se connecte à son compte, le Guest est remplace par son pse
 <h4>
 <code>US16</code> En tant qu’utilisateur, j’aimerais pouvoir communiquer avec mon adversaire pendant la partie.
 </h4>
-<details></details>
+<details>En arrivant sur le site, le chat n'est pas visible par l'utilisateur. Il lui faut cliquer sur une des icones de jeux pour pouvoir rejoindre le chat associé au jeu sélectionné. Une fois un chat rejoint, le visiteur se voit recevoir un pseudo "Guest" suivi d'un nombre aléatoire afin de pouvoir quand même être reconnu par les autres utilisateurs. Il a la possibilité de rejoindre les différents salons et de parler dedans. Un message prévient lors de l'arrivée ou du départ de quelqu'un dans un salon. En changeant de salon, la "fenêtre de texte" se vide. Il est impossible d'envoyer un message vide. Les utilisateurs d'un salon ne voient pas les messages envoyés dans les autres salons
+Quand l'utilisateur se connecte à son compte, le Guest est remplace par son pseudo 
+<videos src="https://youtu.be/gm5C5q-SaCE">
+</details>
 <h4>
 <code>US17</code> En tant qu’administrateur, j’aimerais pouvoir sanctionner les personnes ayant un mauvais comportement.
 </h4>
