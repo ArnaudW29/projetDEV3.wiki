@@ -1,5 +1,5 @@
 ## Voici les différents sites qui nous ont été utiles dans la réalisation de notre projet
-Pour mongoDB, nos références ont été : 
+#### Pour mongoDB, nos références ont été : 
 * https://www.youtube.com/watch?v=pWbMrx5rVBE&
 * https://www.youtube.com/watch?v=AscNhf4IKAA
 * https://www.youtube.com/watch?v=ulRY_SePdEs
@@ -9,11 +9,11 @@ Pour mongoDB, nos références ont été :
 * https://www.youtube.com/watch?v=lWKn72Ej9EU
 * https://www.youtube.com/watch?v=XfLeO_LE6ic
 
-Pour express et node.js, nos références ont été : 
+#### Pour express et node.js, nos références ont été : 
 * https://www.youtube.com/watch?v=LXErOsejHdc
 * https://www.youtube.com/watch?v=rOfT83_eKWk
 
-Pour nos routes API, nos références ont été:
+#### Pour nos routes API, nos références ont été:
 * https://www.youtube.com/watch?v=vLvNr3Wa5YI
 * https://www.youtube.com/watch?v=QUULp3sH1vQ
 * https://www.youtube.com/watch?v=To7EECMzuWU
