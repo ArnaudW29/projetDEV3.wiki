@@ -211,6 +211,15 @@ Utilisation de HttpClientTestingModule et HttpTestingController pour simuler les
 <li>En changeant de salon, la "fenêtre de texte" se vide.</li><li> Il est impossible d'envoyer un message vide.</li>
 <li> Les utilisateurs d'un salon ne voient pas les messages envoyés dans les autres salons</li>
 <li>Quand l'utilisateur se connecte à son compte, le Guest est remplace par son pseudo </li>
+</ul>
+# Services utilisés
+<ul
+<li> User.service</li>
+Le user.service est appelé une première fois au chargement de la page, s'il ne retourne pas de pseudo, un guest est attribué
+Il est à nouveau appelé quand l'utilisateur se connecte à son compte pour obtenir le pseudo et l'utiliser dans le chat textuel
+<li> active-game.service</li>
+Utiliser pour changer de salon à chaque fois que l'utilisateur clique sur une icône de jeux
+</ul>
 
 Petite vidéo de présentation : https://youtu.be/gm5C5q-SaCE
 </details>
