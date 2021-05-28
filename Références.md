@@ -3,6 +3,11 @@ Pour mongoDB nos références on été :
 * https://www.youtube.com/watch?v=pWbMrx5rVBE&
 * https://www.youtube.com/watch?v=AscNhf4IKAA
 * https://www.youtube.com/watch?v=ulRY_SePdEs
+* https://www.youtube.com/watch?v=NO9w6UPKymk
+* https://www.youtube.com/watch?v=61tjf7nvdBQ
+* https://www.youtube.com/watch?v=E2cYPBIbRKM
+* https://www.youtube.com/watch?v=lWKn72Ej9EU
+* https://www.youtube.com/watch?v=XfLeO_LE6ic
 
 https://socket.io/docs/v4/server-instance/ <br>
 https://socket.io/docs/v4/client-socket-instance/ <br>
