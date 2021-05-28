@@ -105,6 +105,23 @@ Get les informations de l'utilisateur spécifié
 }
 ```
 
+<code>DELETE /users</code>
+
+Suppression d'un utilisateur
+
+> **Body** urlencoded
+>
+> Parameter       |       Value
+> ---             |       ---
+> **username**    |       username
+> **password**    |       password
+
+<br>
+
+```
+OK
+```
+
 <code>GET /users/username/[:userId]</code>
 
 Get le username de l'utilisateur spécifié
