@@ -212,8 +212,7 @@ Utilisation de HttpClientTestingModule et HttpTestingController pour simuler les
 <li> Les utilisateurs d'un salon ne voient pas les messages envoyés dans les autres salons</li>
 <li>Quand l'utilisateur se connecte à son compte, le Guest est remplace par son pseudo </li>
 
-# Petite vidéo de présentation
-<videos src="https://youtu.be/gm5C5q-SaCE">
+Petite vidéo de présentation : https://youtu.be/gm5C5q-SaCE
 </details>
 <h4>
 <code>US17</code> En tant qu’administrateur, j’aimerais pouvoir sanctionner les personnes ayant un mauvais comportement.
