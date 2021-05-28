@@ -164,7 +164,7 @@ Get le statut de l'utilisateur spécifié
 true
 ```
 
-<code>POST /sendReg</code>
+<code>PUT users/sendReg</code>
 
 Crée un utilisateur
 
