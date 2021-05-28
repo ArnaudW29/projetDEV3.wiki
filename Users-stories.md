@@ -202,7 +202,7 @@ Utilisation de HttpClientTestingModule et HttpTestingController pour simuler les
 <code>US16</code> En tant qu’utilisateur, j’aimerais pouvoir communiquer avec mon adversaire pendant la partie.
 </h4>
 <details>
-# Spécificités
+<h1> Spécificités</h1>
 <ul>
 <li>En arrivant sur le site, le chat n'est pas visible par l'utilisateur. Il lui faut cliquer sur une des icones de jeux pour pouvoir rejoindre le chat associé au jeu sélectionné.</li>
 <li> Une fois un chat rejoint, le visiteur se voit recevoir un pseudo "Guest" suivi d'un nombre aléatoire afin de pouvoir quand même être reconnu par les autres utilisateurs.</li>
@@ -212,7 +212,7 @@ Utilisation de HttpClientTestingModule et HttpTestingController pour simuler les
 <li> Les utilisateurs d'un salon ne voient pas les messages envoyés dans les autres salons</li>
 <li>Quand l'utilisateur se connecte à son compte, le Guest est remplace par son pseudo </li>
 </ul>
-# Services utilisés
+<h1> Services utilisés </h1>
 <ul
 <li> User.service</li>
 Le user.service est appelé une première fois au chargement de la page, s'il ne retourne pas de pseudo, un guest est attribué
