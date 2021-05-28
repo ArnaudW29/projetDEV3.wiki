@@ -19,5 +19,8 @@ Ce projet n'a pas été une grande réussite en termes de motivation et de respe
 
 ## Sébastien 
 
+Personnellement j'ai eu du mal avec Angular pendant un moment, ça a fort ralenti mon avancement dans mes US et m'a fort démotivé pendant un moment. Une fois que j'ai compris comment ça fonctionnait, j'ai enfin pû avancer. Le problème est que ce moment est arrivé de manière un peu tardive. Je n'ai donc plus eu beaucoup de temps pour réaliser les différentes tâches que je voulais/espèrais accomplir. 
+Contrairement à Angular, la prise en main de Socket IO a été très rapide et plus "amusante", ça ne m'étonnerait pas que je réutilise un jour.
+
 
 
