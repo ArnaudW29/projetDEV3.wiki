@@ -9,6 +9,7 @@
 * [Structure des fichiers](https://github.com/ArnaudW29/projetDEV3/wiki/Sch%C3%A9ma-de-la-structure-des-fichiers)
 * [REST API](https://github.com/ArnaudW29/projetDEV3/wiki/REST-API)
 * [Manuel d'installation](https://github.com/ArnaudW29/projetDEV3/wiki/Manuel-d%27installation)
+* [Database](https://github.com/ArnaudW29/projetDEV3/wiki/Database)
 
 
 **Cahier des charges**
