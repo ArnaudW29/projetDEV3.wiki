@@ -248,7 +248,7 @@ Get tous les logs administratifs
 
 Toutes les routes associées aux jeux
 
-<code>GET /description/[:jeu]
+<code>GET games/description/[:jeu]
 
 Get la description du jeu spécifié
 
@@ -262,7 +262,7 @@ Get la description du jeu spécifié
 "C'est un jeu de stratégie ou il faut bien placer son symbole dans une grille afin d'en aligner 3."
 ```
 
-<code>GET /leaderboard/[:jeu]
+<code>GET games/leaderboard/[:jeu]
 
 Get le leaderboard du jeu spécifié
 
@@ -293,7 +293,7 @@ Get le leaderboard du jeu spécifié
 ]
 ```
 
-<code>GET /images/game_icon/[:jeu]
+<code>GET games/game_icon/[:jeu]
 
 Get l'icône du jeu spécifié
 
@@ -303,7 +303,7 @@ Get l'icône du jeu spécifié
 
 <br>
 
-<code>GET /images/game/[:jeu]
+<code>GET /games/image/[:jeu]
 
 Get l'image du jeu spécifié
 
