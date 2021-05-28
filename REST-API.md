@@ -61,6 +61,20 @@ Get tous les utilisateurs
         "scoreGame3": 4,
         "scoreGame4": 16,
         "password": "psw4"
+    },
+    {
+        "_id": "60927200c08a184e38e95379",
+        "username": "Test",
+        "email": "test@hotmail.com",
+        "password": "Test123",
+        "admin": false,
+        "warning": 0,
+        "blacklist": false,
+        "scoreGame1": 0,
+        "scoreGame2": 0,
+        "scoreGame3": 0,
+        "scoreGame4": 0,
+        "__v": 0
     }
 ]
 ```
