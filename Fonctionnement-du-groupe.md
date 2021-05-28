@@ -5,9 +5,12 @@ Afin de répartir les différente tâches présentes dans le projet, nous avons 
 <li> Préparer le coaching ayant lieu le lendemain</li>
 </ul>
 <br>
+
 ## Outils utilisés
+
 ### Github
 Comme tout bon projet qui se respecte, Github a été le site de gestion de fichiers de notre projet<br>
+
 ### Heroku 
 C'est là-dessus que nous hébergeons notre site, heroku est relié aux fichiers présents sur Github. Quand des fichiers sont mis à jours sur Github, heroku se relance pour deploy en tenant compte des modifications effectuées.<br>
 
