@@ -13,11 +13,12 @@ Installe Angular Flex-Layout, ce qui permet au site de devenir reponsive<br><br>
 Installe express, path, mongoose,cors, body-parser, socket.io et socket.io-client.<br>
 
 Une fois tout installé, il ne suffit qu'à faire :
-###ng build<br>
+### ng build<br>
 Cela va compiler l'application <br><br>
 Puis ouvrir un autre terminal et faire : 
-###nodemon server<br>
-Cela va lancer le serveur en localhost, il ne reste plus qu'à s'y connecter sur le port qui sera précisé dans ce terminal 
+### nodemon server<br>
+Cela va lancer le serveur en localhost<br<br>
+Il ne reste plus qu'à s'y connecter sur le port qui sera précisé dans ce terminal 
 
 
 
